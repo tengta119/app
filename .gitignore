@@ -1,0 +1,8 @@
+/app-framework/app-spring-boot-starter-biz-operationlog/target
+app-framework/app-common/target
+app-framework/app-spring-boot-starter-jackson/target
+app-service/target
+.ai
+.idea
+
+
